@@ -1,0 +1,5 @@
+﻿API Upload Test Document
+
+Hybrid RAG is a document question-answering system.
+It uses semantic search and keyword search.
+The system uses Ollama to generate answers from retrieved documents.

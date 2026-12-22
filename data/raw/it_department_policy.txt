@@ -1,0 +1,33 @@
+﻿IT Department Policy
+
+1. Password Security
+
+Employees must use passwords containing at least 12 characters.
+Passwords must include uppercase letters, lowercase letters, numbers, and special characters.
+Employees must change their passwords every 90 days.
+Passwords must never be shared with colleagues.
+
+2. Data Backup
+
+The IT department performs automatic backups every 24 hours.
+Critical business data is backed up to an encrypted storage system.
+Backup restoration requests must be submitted through the IT helpdesk.
+The IT team tests backup recovery procedures every three months.
+
+3. Software Installation
+
+Employees must obtain IT department approval before installing new software.
+Only licensed and company-approved software may be installed on company devices.
+Employees must not download software from untrusted websites.
+
+4. Security Incidents
+
+Employees must report suspected security incidents to the IT helpdesk immediately.
+The IT team investigates reported incidents.
+Employees must not attempt to investigate security incidents independently.
+
+5. Device Management
+
+Company laptops must be protected with full-disk encryption.
+Employees must lock their computers when leaving their workstations.
+Lost or stolen company devices must be reported to the IT department immediately.
